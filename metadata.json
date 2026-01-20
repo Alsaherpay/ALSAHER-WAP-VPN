@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Alsaher VPN Dashboard",
+  "description": "A high-performance, futuristic VPN management dashboard featuring real-time analytics, server monitoring, and AI-powered support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
